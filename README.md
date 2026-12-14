@@ -49,7 +49,7 @@
 <img width="1037" height="492" alt="Screenshot 2026-12-14 174727" src="https://github.com/user-attachments/assets/1e54a5d4-39f6-463a-a55f-9b335316c2b0" />
 
 ### Name:Sadhana Sree P
-### Register Number:26018226/21226230141
+### Register Number:26018226/212226230141
 
 ## RESULT:
 ###   Thus a prototype of the given part model is developed using 3D Printer.
